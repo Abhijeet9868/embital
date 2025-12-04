@@ -1,0 +1,9 @@
+__pycache__/
+*.pt
+datasets/
+bdd100k/
+bdd100k_images_100k/
+bdd100k_labels/
+bdd100k_seg_maps/
+.ipynb_checkpoints/
+.gemini/
